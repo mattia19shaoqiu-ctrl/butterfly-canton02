@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1715" />
+  <title>蝶映穗城</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="topbar">
+      <h1>蝶映穗城</h1>
+      <button id="gyroButton" class="gyro-button" type="button">开启陀螺仪</button>
+    </header>
+
+    <section class="stage" aria-label="蝶映穗城动态海报">
+      <div class="poster-shell" id="posterShell">
+        <div class="poster-plane poster-base" aria-hidden="true"></div>
+
+        <div class="poster-plane depth depth-a" aria-hidden="true"></div>
+        <div class="poster-plane depth depth-b" aria-hidden="true"></div>
+        <div class="poster-plane depth depth-c" aria-hidden="true"></div>
+        <div class="poster-plane depth depth-d" aria-hidden="true"></div>
+
+        <div class="specular specular-wide" aria-hidden="true"></div>
+        <div class="specular specular-edge" aria-hidden="true"></div>
+        <div class="iridescence" aria-hidden="true"></div>
+        <div class="glass" aria-hidden="true"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="./script.js"></script>
+</body>
+</html>

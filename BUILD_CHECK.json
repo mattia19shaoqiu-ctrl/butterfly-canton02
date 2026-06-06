@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "title": "蝶映穗城",
+  "artwork": "assets/poster.jpeg",
+  "palette_section": false,
+  "artwork_description": false,
+  "layer_description": false,
+  "effects": [
+    "mouse parallax",
+    "device orientation",
+    "localized ghost layers",
+    "specular sweep",
+    "iridescence",
+    "dynamic shadow"
+  ]
+}
